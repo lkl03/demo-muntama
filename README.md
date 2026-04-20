@@ -1,2 +1,7 @@
-# demo-muntama
-Demo web para Muntama — diseñada por eterlab.
+# Muntama
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
